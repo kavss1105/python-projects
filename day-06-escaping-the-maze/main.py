@@ -12,14 +12,6 @@ while not at_goal():
 print("Maze solved!")
 screen.exitonclick()
 
-
-
-
-
-
-
-
-
 # count = 0
 # while count <= 4:
     # tim.forward(100)
